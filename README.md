@@ -1,2 +1,2 @@
-# C-Programlama-odevleri
+# PROGRAMLAMA-1
 C dilinde yaptığım ödevler.
